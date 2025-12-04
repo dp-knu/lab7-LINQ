@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Lab7.Tests/Lab7.Tests.csproj" />
+  <Project Path="lab7/lab7.csproj" />
+</Solution>
